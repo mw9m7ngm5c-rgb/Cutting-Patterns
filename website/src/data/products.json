@@ -4,7 +4,7 @@
     {
       "id": "structural-timber",
       "name": "Structural Timber",
-      "image": "stacked-sawn-pine-boards",
+      "image": "rough-sawn-pine-stacks",
       "summary": "South African pine for roof trusses, framing and general construction.",
       "applications": [
         "Roof trusses",
@@ -35,7 +35,7 @@
     {
       "id": "cca-treated-poles",
       "name": "CCA Treated Poles",
-      "image": "",
+      "image": "poles-entering-treatment-cylinder",
       "summary": "Treated gum (eucalyptus) poles for fencing, building, agriculture and vineyards.",
       "applications": [
         "Fencing",
@@ -53,7 +53,7 @@
     {
       "id": "furniture-grade-timber",
       "name": "Furniture Grade Timber",
-      "image": "stacked-select-grade-boards",
+      "image": "sawn-boards-close-up",
       "summary": "Clear, select-grade boards for furniture makers and joinery.",
       "applications": [
         "Furniture",

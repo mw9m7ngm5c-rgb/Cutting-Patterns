@@ -2,39 +2,39 @@
   "_help": "Every photo on the site. 'source' is the original file (inside my-photos/ or downloads/). After adding or changing a photo here, run: npm run images. Credits for each photo are in IMAGES.md.",
   "images": [
     {
-      "name": "log-yard-pine-logs",
-      "source": "my-photos/industrial-wood-working-factory-with-tree-trunks-ready-be-cut.jpg.avif",
-      "alt": "Stacks of debarked pine logs in a sunny sawmill log yard"
+      "name": "thorpe-log-yard",
+      "source": "my-photos/thorpe-log-yard.jpg",
+      "alt": "A long stack of plantation pine logs in the Thorpe Timbers log yard under a clear blue sky"
     },
     {
-      "name": "log-loader-at-log-yard",
-      "source": "my-photos/wood-processing-factory.jpg.avif",
-      "alt": "A log loader lifting logs onto a large stack of cut logs at a log yard"
+      "name": "thorpe-wood-mizer-sawmill",
+      "source": "my-photos/thorpe-wood-mizer-sawmill.jpg",
+      "alt": "A pine log on the Wood-Mizer sawmill at Thorpe Timbers, with stacks of sawn timber behind"
     },
     {
-      "name": "stacked-sawn-pine-boards",
-      "source": "my-photos/photo-1.jpg",
-      "alt": "Freshly sawn pine boards stacked with spacers to air-dry"
+      "name": "thorpe-treatment-plant",
+      "source": "my-photos/thorpe-treatment-plant.jpg",
+      "alt": "The pressure treatment cylinder at the Thorpe Timbers pole treatment plant"
     },
     {
-      "name": "table-saw-cutting-timber",
-      "source": "my-photos/photo-2.jpg",
-      "alt": "A block of timber being cut on a saw bench, with sawdust on the table"
+      "name": "sunlit-pine-timber",
+      "source": "my-photos/sunlit-pine-timber.jpg",
+      "alt": "Stacks of sawn pine beams drying in the sun at a sawmill"
     },
     {
-      "name": "stacked-select-grade-boards",
-      "source": "my-photos/photo-3.jpg",
-      "alt": "Close-up of the ends of neatly stacked select-grade timber boards"
+      "name": "rough-sawn-pine-stacks",
+      "source": "my-photos/rough-sawn-pine-stacks.jpg",
+      "alt": "Rough-sawn pine timber stacked with spacers in a sawmill shed"
     },
     {
-      "name": "bandsaw-breaking-down-log",
-      "source": "my-photos/photo-4.jpg",
-      "alt": "A bark-covered log being sawn on a sawmill bandsaw carriage"
+      "name": "poles-entering-treatment-cylinder",
+      "source": "my-photos/poles-entering-treatment-cylinder.jpg",
+      "alt": "A trolley of debarked poles entering an open pressure treatment cylinder"
     },
     {
-      "name": "logs-arriving-by-truck",
-      "source": "my-photos/photo-5.webp",
-      "alt": "A timber truck loaded with pine logs being offloaded by crane at the mill"
+      "name": "sawn-boards-close-up",
+      "source": "my-photos/sawn-boards-close-up.jpg",
+      "alt": "Close-up of the ends of neatly stacked sawn boards"
     }
   ]
 }

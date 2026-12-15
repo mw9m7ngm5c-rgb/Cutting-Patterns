@@ -34,7 +34,7 @@ for (const img of images) {
   const swap = meta.orientation && meta.orientation >= 5;
   const width = swap ? meta.height : meta.width;
   const height = swap ? meta.width : meta.height;
-  const widths = [...WIDTHS.filter((w) => w < width), Math.min(width, WIDTHS.at(-1))];
+  const widths = [...WIDTHS.filter((w) => w < Math.min(width, WIDTHS.at(-1))), Math.min(width, WIDTHS.at(-1))];
 
   for (const w of widths) {
     const out = path.join(outDir, `${img.name}-${w}.webp`);

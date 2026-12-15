@@ -1,62 +1,79 @@
 {
-  "log-yard-pine-logs": {
+  "thorpe-log-yard": {
     "widths": [
       400,
       640,
-      740
+      960,
+      1280,
+      1600,
+      1920
     ],
-    "width": 740,
-    "height": 494
+    "width": 1920,
+    "height": 1440
   },
-  "log-loader-at-log-yard": {
+  "thorpe-wood-mizer-sawmill": {
     "widths": [
       400,
       640,
-      740
+      960,
+      1280,
+      1600,
+      1920
     ],
-    "width": 740,
-    "height": 500
+    "width": 1920,
+    "height": 2560
   },
-  "stacked-sawn-pine-boards": {
+  "thorpe-treatment-plant": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1440
+  },
+  "sunlit-pine-timber": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "rough-sawn-pine-stacks": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "poles-entering-treatment-cylinder": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "sawn-boards-close-up": {
     "widths": [
       400,
       540
     ],
     "width": 540,
     "height": 360
-  },
-  "table-saw-cutting-timber": {
-    "widths": [
-      400,
-      612
-    ],
-    "width": 612,
-    "height": 408
-  },
-  "stacked-select-grade-boards": {
-    "widths": [
-      400,
-      612
-    ],
-    "width": 612,
-    "height": 408
-  },
-  "bandsaw-breaking-down-log": {
-    "widths": [
-      400,
-      612
-    ],
-    "width": 612,
-    "height": 408
-  },
-  "logs-arriving-by-truck": {
-    "widths": [
-      400,
-      640,
-      960,
-      1000
-    ],
-    "width": 1000,
-    "height": 498
   }
 }
