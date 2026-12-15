@@ -1,0 +1,40 @@
+{
+  "_help": "Every photo on the site. 'source' is the original file (inside my-photos/ or downloads/). After adding or changing a photo here, run: npm run images. Credits for each photo are in IMAGES.md.",
+  "images": [
+    {
+      "name": "thorpe-log-yard",
+      "source": "my-photos/thorpe-log-yard.jpg",
+      "alt": "A long stack of plantation pine logs in the Thorpe Timbers log yard under a clear blue sky"
+    },
+    {
+      "name": "thorpe-wood-mizer-sawmill",
+      "source": "my-photos/thorpe-wood-mizer-sawmill.jpg",
+      "alt": "A pine log on the Wood-Mizer sawmill at Thorpe Timbers, with stacks of sawn timber behind"
+    },
+    {
+      "name": "thorpe-treatment-plant",
+      "source": "my-photos/thorpe-treatment-plant.jpg",
+      "alt": "The pressure treatment cylinder at the Thorpe Timbers pole treatment plant"
+    },
+    {
+      "name": "sunlit-pine-timber",
+      "source": "my-photos/sunlit-pine-timber.jpg",
+      "alt": "Stacks of sawn pine beams drying in the sun at a sawmill"
+    },
+    {
+      "name": "rough-sawn-pine-stacks",
+      "source": "my-photos/rough-sawn-pine-stacks.jpg",
+      "alt": "Rough-sawn pine timber stacked with spacers in a sawmill shed"
+    },
+    {
+      "name": "poles-entering-treatment-cylinder",
+      "source": "my-photos/poles-entering-treatment-cylinder.jpg",
+      "alt": "A trolley of debarked poles entering an open pressure treatment cylinder"
+    },
+    {
+      "name": "sawn-boards-close-up",
+      "source": "my-photos/sawn-boards-close-up.jpg",
+      "alt": "Close-up of the ends of neatly stacked sawn boards"
+    }
+  ]
+}

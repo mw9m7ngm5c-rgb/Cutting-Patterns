@@ -1,0 +1,79 @@
+{
+  "thorpe-log-yard": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1440
+  },
+  "thorpe-wood-mizer-sawmill": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 2560
+  },
+  "thorpe-treatment-plant": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1440
+  },
+  "sunlit-pine-timber": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "rough-sawn-pine-stacks": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "poles-entering-treatment-cylinder": {
+    "widths": [
+      400,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "sawn-boards-close-up": {
+    "widths": [
+      400,
+      540
+    ],
+    "width": 540,
+    "height": 360
+  }
+}
